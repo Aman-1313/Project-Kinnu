@@ -100,6 +100,13 @@ button {
   font-size: 28px;
   animation: floatUp 2s ease-in-out infinite;
 }
+.proposal-image {
+  width: 220px;
+  max-width: 90%;
+  margin-bottom: 20px;
+  border-radius: 16px;
+}
+
 
 @keyframes floatUp {
   0% {
